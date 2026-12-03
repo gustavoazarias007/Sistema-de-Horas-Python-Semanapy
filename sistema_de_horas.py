@@ -2,25 +2,25 @@ from datetime import datetime
 
 
 def segundos_para_minutos(segundos: float) -> float:
-    """Converte segundos para minutos."""
+
     return segundos / 60
 
 
 def minutos_para_horas(minutos: float) -> float:
-    """Converte minutos para horas."""
+
     return minutos / 60
 
 
 def horas_para_dias(horas: float) -> float:
-    """Converte horas para dias."""
+
     return horas / 24
 
 
 def ler_valor_positivo(mensagem: str, permitir_zero: bool = True) -> float:
-    """Solicita um número válido e positivo ao usuário, tratando erros de digitação."""
+    
     while True:
         try:
-            # Aceita tanto ponto quanto vírgula como separador decimal
+           
             entrada = input(mensagem).strip().replace(",", ".")
             valor = float(entrada)
 
@@ -34,7 +34,7 @@ def ler_valor_positivo(mensagem: str, permitir_zero: bool = True) -> float:
 
 
 def registrar_horas(registros: list[dict]) -> None:
-    """Registra uma atividade com a quantidade de horas e data/hora atual."""
+    
     descricao = input("Descrição da atividade: ").strip()
     while not descricao:
         print("Erro: A descrição não pode ficar vazia.")
@@ -52,7 +52,7 @@ def registrar_horas(registros: list[dict]) -> None:
 
 
 def exibir_registros(registros: list[dict]) -> None:
-    """Exibe todas as horas registradas e calcula o total acumulado."""
+    
     if not registros:
         print("\nNenhuma hora foi registrada ainda.")
         return
@@ -69,7 +69,7 @@ def exibir_registros(registros: list[dict]) -> None:
 
 
 def exibir_menu() -> None:
-    """Exibe o menu principal do sistema."""
+    
     print("\n=== SISTEMA DE HORAS ===")
     print("1. Converter segundos para minutos")
     print("2. Converter minutos para horas")
@@ -80,7 +80,7 @@ def exibir_menu() -> None:
 
 
 def main() -> None:
-    """Função principal que gerencia o fluxo do programa."""
+    
     registros_horas = []
 
     while True:
